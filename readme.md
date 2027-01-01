@@ -96,6 +96,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 - [Every](https://every.to?utm_source=newsletter.surf) - [review](https://newsletter.surf/newsletter/every) - A next-generation media company for operators.
 - [First Round Review](https://review.firstround.com?utm_source=newsletter.surf) - [review](https://newsletter.surf/newsletter/first-round-review) - Tactical company-building advice from operators.
 - [Indie Hackers](https://www.indiehackers.com?utm_source=newsletter.surf) - [review](https://newsletter.surf/newsletter/indie-hackers) - Stories from people building profitable online businesses.
+- [AffiliList Monday Affiliate Digest](https://www.affililist.com) - Weekly curated digest of newly verified SaaS and AI affiliate programs with commission rates and cookie windows.
 - [Morning Brew](https://www.morningbrew.com?utm_source=newsletter.surf) - [review](https://newsletter.surf/newsletter/morning-brew) - Business news for the next generation of leaders.
 - [Newcomer](https://www.newcomer.co?utm_source=newsletter.surf) - [review](https://newsletter.surf/newsletter/newcomer) - Venture capital and the startup industry, reported.
 - [Not Boring](https://www.notboring.co?utm_source=newsletter.surf) - [review](https://newsletter.surf/newsletter/not-boring) - Business strategy essays for the internet economy.
